@@ -1,0 +1,28 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html,body{
+  width: 100%;
+  height: 100%;
+}
+.app {
+  width: 100%;
+  height: 100vh;
+  background-color: #242424;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box{
+  width: 100px;
+  height: 100px;
+  background-color: #dbdbdb;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.box:hover{
+  background-color: #0918e6;
+}
